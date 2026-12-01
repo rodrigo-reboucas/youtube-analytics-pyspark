@@ -1,0 +1,4 @@
+pyspark==3.5.3
+numpy==2.4.6
+setuptools<80
+pytest==9.2.0
