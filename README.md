@@ -12,6 +12,12 @@ Pipeline em PySpark (bronze → silver → gold) sobre 1.869 vídeos e 18.159 co
 
 **Recomendação:** para comparar temas, use a taxa mediana de vídeos com idade parecida, não o total de interações.
 
+## Demo
+
+**Acesse: [rodrigo-reboucas-youtube-analytics-pyspark.streamlit.app](https://rodrigo-reboucas-youtube-analytics-pyspark.streamlit.app/)**
+
+App em Streamlit e Plotly com o ranking de engajamento por tema, o sentimento dos comentários, os vídeos mais engajados e a comparação dos modelos.
+
 ## Dados
 
 [YouTube Statistics](https://www.kaggle.com/datasets/advaypatil/youtube-statistics), de Advay Patil (Kaggle, CC0). Vídeos publicados entre jul/2007 e ago/2022. O repositório guarda só a camada gold.
